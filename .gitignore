@@ -1,0 +1,11 @@
+<CodeBlock language="gitignore">pycache/
+*.pyc
+*.pyo
+db.sqlite3
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+*.log
+</CodeBlock>
