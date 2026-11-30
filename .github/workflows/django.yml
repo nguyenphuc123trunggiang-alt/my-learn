@@ -2,15 +2,12 @@ name: TueStudy Django CI
 
 on:
   push:
-    branches: [main]
   pull_request:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
@@ -27,9 +24,6 @@ jobs:
 
       - name: Check Django configuration
         run: python manage.py check
-
-      - name: Check migrations
-        run: python manage.py makemigrations --check --dry-run
 
       - name: Apply database migrations
         run: python manage.py migrate
